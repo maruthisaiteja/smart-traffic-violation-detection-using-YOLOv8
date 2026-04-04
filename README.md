@@ -63,27 +63,24 @@ SMART-TRAFFIC-VIOLATION/
 ```bash
 git clone https://github.com/maruthisaiteja/smart-traffic-violation-detection-using-YOLOv8
 cd smart-traffic-violation-detection
-
-2️⃣ Install dependencies
 pip install -r requirements.txt
-
-3️⃣ Download YOLOv8 Model
-
 Download the model from:
 👉 https://github.com/ultralytics/assets/releases
 
 Place the model file inside:
 
 backend/
-
-4️⃣ Run the application
 python backend/app.py
 
-📷 Output
+```
+### OUTPUT
 
-assets/Screenshot 2026-04-04 193911.png assets/Screenshot 2026-04-04 193936.png assets/Screenshot 2026-04-04 193951.png assets/Screenshot 2026-04-04 193832.png
+![Detection](assets/Screenshot%202026-04-04%20193911.png)
+![Result](assets/Screenshot%202026-04-04%20193936.png)
+![Output](assets/Screenshot%202026-04-04%20193951.png)
+![System](assets/Screenshot%202026-04-04%20193832.png)
 
-🧠 How It Works
+### 🧠 How It Works
 Video input is processed frame-by-frame
 YOLOv8 detects objects like vehicles and helmets
 System identifies violations (no helmet / signal jump)
@@ -98,10 +95,10 @@ Violation details are stored in logs/database
 
 Contributions are welcome! Feel free to fork this repository and submit a pull request.
 
-📄 License
+### 📄 License
 
 This project is open-source and available under the MIT License.
 
-👨‍💻 Author
+### 👨‍💻 Author
 Maruthi Sai Teja
 📍 Hyderabad, India
