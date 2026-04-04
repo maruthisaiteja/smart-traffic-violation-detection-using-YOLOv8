@@ -75,10 +75,14 @@ python backend/app.py
 ```
 ### OUTPUT
 
-![Detection](assets/Screenshot%202026-04-04%20193911.png)
-![Result](assets/Screenshot%202026-04-04%20193936.png)
-![Output](assets/Screenshot%202026-04-04%20193951.png)
-![System](assets/Screenshot%202026-04-04%20193832.png)
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-AI-red)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+![Detection](assets/dashboard.png)
+![Result](assets/logs.png)
+![Output](assets/backend.png)
+![System](assets/detection.png)
 
 ### 🧠 How It Works
 Video input is processed frame-by-frame
@@ -94,6 +98,11 @@ Violation details are stored in logs/database
 🤝 Contributing
 
 Contributions are welcome! Feel free to fork this repository and submit a pull request.
+
+## 🌍 Real-World Impact
+- Helps traffic police automate violation detection
+- Reduces manual monitoring effort
+- Improves road safety using AI
 
 ### 📄 License
 
